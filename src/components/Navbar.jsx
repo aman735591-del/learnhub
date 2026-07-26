@@ -35,14 +35,14 @@ function Navbar() {
             </Link>
           ))}
           <div className="navbar__actions navbar__actions--mobile">
-            <a href="#" className="btn btn-ghost">Log in</a>
-            <a href="#" className="btn btn-primary">Sign up</a>
+            <Link to="/login" className="btn btn-ghost">Log in</Link>
+            <Link to="/signup" className="btn btn-primary">Sign up</Link>
           </div>
         </nav>
 
         <div className="navbar__actions navbar__actions--desktop">
-          <a href="#" className="btn btn-ghost">Log in</a>
-          <a href="#" className="btn btn-primary">Sign up</a>
+          <Link to="/login" className="btn btn-ghost">Log in</Link>
+          <Link to="/signup" className="btn btn-primary">Sign up</Link>
         </div>
 
         <button
